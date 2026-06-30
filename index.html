@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Hero – Hyperlocal Problem Solver</title>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+
+    <!-- Toast Notifications Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- --- 1. NAVIGATION BAR --- -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="#hero" class="logo" id="navLogo">
+          <!-- Custom SVG Shield/Hero Logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span>Community Hero</span>
+        </a>
+        
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"/>
+            <line x1="4" x2="20" y1="6" y2="6"/>
+            <line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#interactive-hub" class="nav-link" id="navReportLink">Report Issue</a></li>
+          <li><a href="#interactive-hub" class="nav-link" id="navDashboardLink">Dashboard</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#interactive-hub" class="nav-link nav-btn">Report Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- --- 2. HERO SECTION --- -->
+    <header class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-tagline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+              </svg>
+              <span>Voted #1 Civic Hackathon Concept</span>
+            </div>
+            <h1 class="hero-title">Making Communities<br><span>Better Together</span></h1>
+            <p class="hero-subtitle">
+              Report local civic issues like potholes, garbage, water leakage and damaged streetlights. Help build a cleaner and safer city.
+            </p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary" id="heroReportBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Report Issue
+              </button>
+              <button class="btn btn-secondary" id="heroDashboardBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                View Dashboard
+              </button>
+            </div>
+          </div>
+          <div class="hero-illustration">
+            <div class="illustration-circle"></div>
+            <!-- Floating Preview Card -->
+            <div class="hero-card-preview">
+              <div class="preview-header">
+                <span class="preview-status">In Progress</span>
+                <span style="font-size: 0.75rem; font-weight: bold; color: var(--primary);">Roads & Streets</span>
+              </div>
+              <h4 class="preview-title">Repairing Broad Street Potholes</h4>
+              <div class="preview-location">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Broad Street Lane 4, Metro Area</span>
+              </div>
+              <div class="preview-bar">
+                <div class="preview-progress"></div>
+              </div>
+              <div class="preview-meta">
+                <span class="preview-votes">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                  42 Neighbors Supported
+                </span>
+                <span style="font-size: 0.75rem; color: var(--text-light);">Updated 5m ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- --- 3. FEATURE SECTION --- -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Key Features</span>
+          <h2 class="section-title">Smart Infrastructure. Safer Neighborhoods.</h2>
+          <p>Community Hero provides intuitive interfaces that turn passive residents into proactive problem-solving local champions.</p>
+        </div>
+        
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <div class="feature-card" id="featureCard1">
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">📍 Report Issues</h3>
+            <p class="feature-card-desc">Geolocate and pin civic breakdowns instantly. Snap a picture and upload in seconds from any device.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="feature-card" id="featureCard2">
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                <path d="M12 6v12"/>
+                <path d="M8 10h8"/>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">🤖 AI Smart Categorization</h3>
+            <p class="feature-card-desc">Our intelligent natural language processing automatically identifies and categorizes reports for rapid dispatch.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="feature-card" id="featureCard3">
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">📊 Track Issue Status</h3>
+            <p class="feature-card-desc">Receive instant updates as your report transitions through review, active repair, and eventual resolution.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="feature-card" id="featureCard4">
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">🌍 Community Participation</h3>
+            <p class="feature-card-desc">Upvote, escalate, and comment on public complaints. Work together to prioritize collective neighborhood needs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- 4. INTERACTIVE ACTION HUB (FORM & DASHBOARD VIEWS) --- -->
+    <section class="section interaction-area" id="interactive-hub">
+      <div class="container">
+        <div class="section-header text-center" style="margin-bottom: 30px;">
+          <span class="section-tag" style="color: var(--accent);">Take Action</span>
+          <h2 class="section-title">The Hyperlocal Citizen Sandbox</h2>
+          <p>Submit a live issue below to watch the client-side AI and neighborhood dashboard sync in real-time!</p>
+        </div>
+
+        <!-- View Tabs Selection -->
+        <div class="view-tabs">
+          <button class="tab-btn active" id="tabReport">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+              <path d="M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+            </svg>
+            Report an Issue
+          </button>
+          <button class="tab-btn" id="tabDashboard">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="9" x2="15" y1="9" y2="9"/>
+              <line x1="9" x2="15" y1="13" y2="13"/>
+              <line x1="9" x2="13" y1="17" y2="17"/>
+            </svg>
+            Neighborhood Feed & Map
+          </button>
+        </div>
+
+        <!-- Tab Views Container -->
+        <div class="view-content">
+
+          <!-- TAB VIEW 1: REPORT ISSUE FORM -->
+          <div class="interactive-view active" id="viewReport">
+            <div class="report-grid">
+              
+              <!-- Left: The Form -->
+              <div class="form-container">
+                <form id="reportForm">
+                  
+                  <div class="form-group">
+                    <label class="form-label" for="issueTitle">Brief Issue Heading <span style="color: var(--danger);">*</span></label>
+                    <input type="text" class="form-input" id="issueTitle" placeholder="e.g., Pothole on Pine Street corner" required>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label class="form-label" for="issueCategory">Category Selection <span style="color: var(--danger);">*</span></label>
+                      <select class="form-select" id="issueCategory" required>
+                        <option value="Roads & Streets" selected>Roads & Streets</option>
+                        <option value="Waste Management">Waste Management</option>
+                        <option value="Utilities">Utilities (Water & Pipe Leakage)</option>
+                        <option value="Public Lighting">Public Lighting (Streetlights)</option>
+                      </select>
+                    </div>
+
+                    <div class="form-group">
+                      <label class="form-label" for="issueLocation">Location Pinpoint <span style="color: var(--danger);">*</span></label>
+                      <div class="location-input-group">
+                        <input type="text" class="form-input" id="issueLocation" placeholder="e.g., Corner of Pine St and 4th Ave" required>
+                        <button type="button" class="btn-locate" id="locateBtn" title="Detect Current Coordinates">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="issueDescription">Detailed Description <span style="color: var(--danger);">*</span></label>
+                    <textarea class="form-textarea" id="issueDescription" placeholder="Provide details like sizes, safety impact, or landmarks. Try typing: 'A broken street lamp' or 'A big water pipe leakage' to test AI classification!" required></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label">Attach Photo Proof (Optional)</label>
+                    <div class="upload-zone" id="uploadZone">
+                      <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                      <div class="upload-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                          <polyline points="17 8 12 3 7 8"/>
+                          <line x1="12" x2="12" y1="3" y2="15"/>
+                        </svg>
+                      </div>
+                      <div class="upload-text">Drag & drop photo here, or <span style="color: var(--primary); font-weight: 600;">browse files</span></div>
+                      <div class="upload-hint">Supports PNG, JPG, JPEG up to 10MB</div>
+                    </div>
+                    <!-- Attached File Preview -->
+                    <div class="file-preview-container" id="filePreview">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>
+                      <span id="fileName" style="font-weight: 600; text-overflow: ellipsis; overflow: hidden; white-space: nowrap;"></span>
+                      <button type="button" class="btn-remove-file" id="removeFile">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary w-full" id="submitReportBtn" style="width: 100%; margin-top: 10px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    File Report with AI Routing
+                  </button>
+
+                </form>
+
+                <!-- Beautiful Gemini Loading Animation Card -->
+                <div id="aiLoadingState" class="ai-loading-card" style="display: none; margin-top: 24px;">
+                  <div class="ai-loading-spinner-wrapper">
+                    <div class="ai-glowing-ring"></div>
+                    <svg class="ai-magic-pulse" style="width: 20px; height: 20px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m12 3-1.912 5.886L4.202 9l5.886 1.912L12 16.8l1.912-5.888L19.798 9l-5.886-1.912z"/>
+                      <path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>
+                    </svg>
+                  </div>
+                  <div class="ai-loading-text-container">
+                    <h4 class="ai-loading-title">Analyzing complaint with Gemini...</h4>
+                    <p class="ai-loading-subtitle">Extracting severity, priority, and routing coordinates using Gemini 3.5 Flash...</p>
+                  </div>
+                </div>
+
+                <!-- Beautiful Real Gemini AI Assessment Result Card -->
+                <div id="aiAssessmentResult" class="feed-ai-card" style="display: none; margin-top: 24px;">
+                  <div class="feed-ai-header">
+                    <svg class="feed-ai-icon" style="width: 20px; height: 20px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m12 3-1.912 5.886L4.202 9l5.886 1.912L12 16.8l1.912-5.888L19.798 9l-5.886-1.912z"/>
+                      <path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>
+                    </svg>
+                    <span class="feed-ai-title">🤖 AI Analysis</span>
+                  </div>
+                  
+                  <div class="feed-ai-grid">
+                    <div class="feed-ai-item">
+                      <div class="feed-ai-item-inner">
+                        <svg class="feed-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
+                        <div>
+                          <span class="feed-ai-label">Category</span>
+                          <span id="aiResultCategory" class="feed-ai-value">-</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="feed-ai-item">
+                      <div class="feed-ai-item-inner">
+                        <svg class="feed-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                        <div>
+                          <span class="feed-ai-label">Severity</span>
+                          <span id="aiResultSeverity" class="feed-ai-badge">-</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="feed-ai-item">
+                      <div class="feed-ai-item-inner">
+                        <svg class="feed-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="m17 5-5-3-5 3v11l5 3 5-3V5Z"/></svg>
+                        <div>
+                          <span class="feed-ai-label">Priority</span>
+                          <span id="aiResultPriority" class="feed-ai-badge">-</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="feed-ai-item">
+                      <div class="feed-ai-item-inner">
+                        <svg class="feed-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                        <div>
+                          <span class="feed-ai-label">Department</span>
+                          <span id="aiResultDepartment" class="feed-ai-value">-</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="feed-ai-recommendation">
+                    <span class="feed-ai-label">Recommendation</span>
+                    <p id="aiResultSuggestion" class="feed-ai-text">-</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Smart Assistant Sidebar -->
+              <div class="ai-helper-sidebar">
+                
+                <!-- AI Smart Categorizer Card -->
+                <div class="ai-card">
+                  <div class="ai-header">
+                    <svg id="predictedIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                      <polyline points="2 17 12 22 22 17"/>
+                      <polyline points="2 12 12 17 22 12"/>
+                    </svg>
+                    <span class="ai-title">AI Smart Routing</span>
+                  </div>
+                  <p class="ai-description">
+                    As you type your description, our built-in NLP engine scans keywords to predict the correct civic category.
+                  </p>
+                  <div class="ai-tag-prediction">
+                    <span class="prediction-label">Identified Category</span>
+                    <span class="prediction-badge" id="predictedCategory">
+                      Analyzing text...
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Citizen guidelines -->
+                <div class="ai-tips-card">
+                  <h4 class="tips-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                    Community Guidelines
+                  </h4>
+                  <ul class="tips-list">
+                    <li><strong>Be Precise</strong>: Include specific details like size, color, or nearby physical shop names.</li>
+                    <li><strong>Safety First</strong>: Only take photo proof when it is fully safe to do so.</li>
+                    <li><strong>No Double Logging</strong>: Check the Neighborhood Feed to see if someone has already logged it. Upvoting is better!</li>
+                  </ul>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+          <!-- TAB VIEW 2: NEIGHBORHOOD FEED & MAP -->
+          <div class="interactive-view" id="viewDashboard">
+            
+            <!-- Dashboard Header and Google Gemini Badge -->
+            <div class="dashboard-header-bar">
+              <h3 class="dashboard-title">Neighborhood Operations Feed</h3>
+              <div class="gemini-powered-badge">
+                <svg class="ai-magic-pulse" style="width: 14px; height: 14px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3-1.912 5.886L4.202 9l5.886 1.912L12 16.8l1.912-5.888L19.798 9l-5.886-1.912z"/>
+                  <path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>
+                </svg>
+                <span>Powered by Google Gemini AI</span>
+              </div>
+            </div>
+
+            <!-- Dynamic KPIs -->
+            <div class="dashboard-stats">
+              <div class="stat-card">
+                <div class="stat-icon" style="background-color: var(--primary-light); color: var(--primary);">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-count" id="statTotal">4</span>
+                  <span class="stat-label">Total Logged</span>
+                </div>
+              </div>
+              
+              <div class="stat-card">
+                <div class="stat-icon" style="background-color: var(--accent-light); color: var(--accent);">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-count" id="statResolved">1</span>
+                  <span class="stat-label">Resolved</span>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon" style="background-color: #fffbeb; color: #d97706;">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-count" id="statProgress">1</span>
+                  <span class="stat-label">In Progress</span>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon" style="background-color: var(--warning-light); color: #b45309;">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-count" id="statReview">2</span>
+                  <span class="stat-label">Pending Review</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feed Search and Dropdown Controls -->
+            <div class="dashboard-controls">
+              <div class="search-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" class="search-input" id="searchInput" placeholder="Search by description, street, or keyword...">
+              </div>
+              <div class="filter-group">
+                <select class="filter-select" id="categoryFilter">
+                  <option value="All" selected>All Categories</option>
+                  <option value="Roads & Streets">Roads & Streets</option>
+                  <option value="Waste Management">Waste Management</option>
+                  <option value="Utilities">Utilities</option>
+                  <option value="Public Lighting">Public Lighting</option>
+                </select>
+                <select class="filter-select" id="statusFilter">
+                  <option value="All" selected>All Statuses</option>
+                  <option value="Submitted">Submitted</option>
+                  <option value="Under Review">Under Review</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Resolved">Resolved</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Main Split Grid: Feed and Mock Map -->
+            <div class="feed-grid">
+              
+              <!-- Left Column: Scrollable list of active complaints -->
+              <div class="issues-feed" id="issuesFeed">
+                <!-- Javascript Injection -->
+              </div>
+
+              <!-- Right Column: Mock Interactive Vector Map -->
+              <div class="map-container" id="mapContainer">
+                <div class="map-header">
+                  <h4 class="map-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/></svg>
+                    Hyperlocal Live Map
+                  </h4>
+                  <div class="map-legend">
+                    <div class="legend-item"><span class="legend-dot" style="background-color: var(--warning);"></span><span>Road</span></div>
+                    <div class="legend-item"><span class="legend-dot" style="background-color: var(--danger);"></span><span>Waste</span></div>
+                    <div class="legend-item"><span class="legend-dot" style="background-color: var(--primary);"></span><span>Water</span></div>
+                    <div class="legend-item"><span class="legend-dot" style="background-color: var(--accent);"></span><span>Lighting</span></div>
+                  </div>
+                </div>
+                <!-- Interactive Canvas Area -->
+                <div class="map-body" id="mapBody">
+                  <!-- Street Layout Grid Lines drawn with pure CSS -->
+                  <div class="street street-h1"></div>
+                  <div class="street street-h2"></div>
+                  <div class="street street-v1"></div>
+                  <div class="street street-v2"></div>
+                  
+                  <!-- Places / Landmark Labels -->
+                  <div class="park-block">Central Park</div>
+                  <div class="market-block">Sector 4 Market</div>
+
+                  <!-- Markers injected here by Javascript -->
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- --- 5. ABOUT SECTION --- -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div>
+            <span class="section-tag">About Community Hero</span>
+            <h2 class="section-title" style="margin-bottom: 24px;">Empowering Neighbors for Better Neighborhoods</h2>
+            <p class="about-text">
+              Community Hero is an innovative hyperlocal civic platform that empowers citizens to actively participate in improving their neighborhoods. By bridging the gap between local authorities and residents, the platform provides a transparent, AI-powered system for reporting, categorizing, and tracking public infrastructure and environmental issues. We believe that small actions by community heroes lead to massive positive changes, creating cleaner, safer, and more resilient cities for everyone.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="about-stat-box">
+              <div class="about-stat-number">1.2k+</div>
+              <div class="about-stat-label">Active Heroes</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-box-content">
+                <div class="about-stat-number">450+</div>
+                <div class="about-stat-label">Issues Resolved</div>
+              </div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-number">98%</div>
+              <div class="about-stat-label">AI Accuracy</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-number">&lt; 4h</div>
+              <div class="about-stat-label">Response Time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- 6. FOOTER --- -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#hero" class="logo" style="margin-bottom: 12px; display: inline-flex;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+              <span>Community Hero</span>
+            </a>
+            <p class="footer-desc">
+              Building civic agency and enabling residents to co-create cleaner, safer, and happier cities.
+            </p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-link-group">
+              <h5>Quick Links</h5>
+              <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#interactive-hub">Report Issue</a></li>
+                <li><a href="#interactive-hub">Dashboard</a></li>
+                <li><a href="#about">About</a></li>
+              </ul>
+            </div>
+            <div class="footer-link-group">
+              <h5>Legal & Admin</h5>
+              <ul>
+                <li><a href="#" onclick="event.preventDefault(); alert('Municipal Administration Interface is locked under authority login.');">Municipal Login</a></li>
+                <li><a href="#" onclick="event.preventDefault();">Privacy Policy</a></li>
+                <li><a href="#" onclick="event.preventDefault();">Terms of Service</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Community Hero. All rights reserved.</p>
+          <p>Made for Google AI Hackathon</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Custom Client-Side Interactions Script -->
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
